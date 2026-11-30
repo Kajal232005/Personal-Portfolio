@@ -2,12 +2,8 @@
 
 A responsive personal portfolio built with plain HTML, CSS and JavaScript.
 
-## Run locally
-1. Extract the ZIP file.
-2. Open the `kajal_portfolio` folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
 
-No build tools or package installation are required.
+
 
 ## Personalise before publishing
 1. In `index.html`, replace `your.email@example.com` in the contact section with your real email address.
