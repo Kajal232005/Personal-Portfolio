@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kajal Singh Lodhi — Computer Science student, aspiring software developer, and technology enthusiast." />
+  <title>Kajal Singh Lodhi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Kajal home">k<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme">
+        <span id="themeIcon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-bg shape-one"></div><div class="hero-bg shape-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Available for opportunities</div>
+          <p class="hello">Hello, I'm</p>
+          <h1>Kajal Singh<br><span class="gradient-text">Lodhi.</span></h1>
+          <h2 class="role-line">I'm an aspiring <span id="typingText">Software Developer</span><span class="cursor">|</span></h2>
+          <p class="hero-description">I enjoy turning ideas into thoughtful digital experiences through clean code, creative problem-solving, and continuous learning.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="btn btn-secondary" href="#contact">Let's connect</a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/Kajal232005" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+            <a href="https://www.linkedin.com/in/kajal-singh-lodhi-231180361/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+            <span class="social-note">Find me online</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="profile-card">
+            <div class="profile-top"><span class="mini-dot pink"></span><span class="mini-dot yellow"></span><span class="mini-dot green"></span><span class="profile-label">A little about me</span></div>
+            <div class="avatar">K<span>.</span></div>
+            <h3>Curious mind.<br>Creative builder.</h3>
+            <p>Computer Science & Engineering</p>
+            <div class="profile-tags"><span>Problem solving</span><span>Web development</span><span>Learning every day</span></div>
+          </div>
+          <div class="floating-chip chip-code"><span>⌘</span> Building with code</div>
+          <div class="floating-chip chip-star">✦ <span>Always curious</span></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">GET TO KNOW ME</p><h2>A bit about <span class="gradient-text">who I am.</span></h2><p class="section-subtitle">A student, a problem solver, and an enthusiastic learner.</p></div>
+        <div class="about-grid">
+          <div class="about-note reveal"><div class="note-icon">✿</div><h3>Building today.<br>Growing every day.</h3><p>I'm a final-year Computer Science and Engineering student at Institute of Engineering and Science, IPS Academy, Indore. I love exploring technology and creating useful solutions that make everyday life easier.</p><p>My interests include software development, frontend engineering, databases, and emerging AI-powered applications.</p><a class="text-link" href="#contact">Get in touch <span>→</span></a></div>
+          <div class="about-facts reveal">
+            <div class="fact-card"><span class="fact-icon lavender">⌘</span><div><strong>9.34/10</strong><small>Academic CGPA</small></div></div>
+            <div class="fact-card"><span class="fact-icon peach">⌁</span><div><strong>2027</strong><small>Expected graduation</small></div></div>
+            <div class="fact-card"><span class="fact-icon mint">⌖</span><div><strong>Indore, India</strong><small>Based in Madhya Pradesh</small></div></div>
+            <div class="quote-card"><span>“</span><p>Great things are built one curious question and one line of code at a time.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">WHAT I WORK WITH</p><h2>My <span class="gradient-text">toolkit.</span></h2><p class="section-subtitle">Technologies and concepts I'm learning and building with.</p></div>
+        <div class="skill-tabs reveal" role="tablist" aria-label="Skill categories">
+          <button class="skill-tab active" data-category="all" role="tab" aria-selected="true">All skills</button>
+          <button class="skill-tab" data-category="languages" role="tab" aria-selected="false">Languages</button>
+          <button class="skill-tab" data-category="web" role="tab" aria-selected="false">Web</button>
+          <button class="skill-tab" data-category="database" role="tab" aria-selected="false">Database</button>
+          <button class="skill-tab" data-category="core" role="tab" aria-selected="false">Core CS & Tools</button>
+        </div>
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-card" data-category="languages"><span class="skill-symbol">Ja</span><strong>Java</strong><small>Programming</small></div>
+          <div class="skill-card" data-category="languages"><span class="skill-symbol">Py</span><strong>Python</strong><small>Programming</small></div>
+          <div class="skill-card" data-category="languages"><span class="skill-symbol">C++</span><strong>C / C++</strong><small>Programming</small></div>
+          <div class="skill-card" data-category="web"><span class="skill-symbol">5</span><strong>HTML & CSS</strong><small>Web fundamentals</small></div>
+          <div class="skill-card" data-category="web"><span class="skill-symbol">JS</span><strong>JavaScript</strong><small>Web development</small></div>
+          <div class="skill-card" data-category="web"><span class="skill-symbol">Re</span><strong>React</strong><small>Frontend</small></div>
+          <div class="skill-card" data-category="web"><span class="skill-symbol">No</span><strong>Node.js</strong><small>Backend</small></div>
+          <div class="skill-card" data-category="database"><span class="skill-symbol">Pg</span><strong>PostgreSQL</strong><small>Database</small></div>
+          <div class="skill-card" data-category="database"><span class="skill-symbol">My</span><strong>MySQL</strong><small>Database</small></div>
+          <div class="skill-card" data-category="core"><span class="skill-symbol">DB</span><strong>DBMS</strong><small>Core concept</small></div>
+          <div class="skill-card" data-category="core"><span class="skill-symbol">OS</span><strong>Operating Systems</strong><small>Core concept</small></div>
+          <div class="skill-card" data-category="core"><span class="skill-symbol">NW</span><strong>Computer Networks</strong><small>Core concept</small></div>
+          <div class="skill-card" data-category="core"><span class="skill-symbol">Git</span><strong>Git & GitHub</strong><small>Version control</small></div>
+          <div class="skill-card" data-category="core"><span class="skill-symbol">VS</span><strong>VS Code</strong><small>Development tool</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">SELECTED WORK</p><h2>Things I've <span class="gradient-text">worked on.</span></h2><p class="section-subtitle">A few projects that reflect my curiosity and learning.</p></div>
+        <div class="projects-grid">
+          <article class="project-card featured-project reveal">
+            <div class="project-art sahay-art"><div class="art-orb"></div><div class="art-window"><div class="window-dots">● ● ●</div><div class="care-heart">♡</div><div class="art-lines"><i></i><i></i><i></i></div></div><span class="art-caption">Care. Connect. Protect.</span></div>
+            <div class="project-content"><div class="project-meta"><span>FEATURED PROJECT</span><span>01 / 02</span></div><h3>SahayAyu</h3><p>An AI-powered elderly care platform designed to connect elderly users with nearby volunteers for assistance. The concept includes SOS support, volunteer assistance, and an AI chatbot.</p><div class="tag-list"><span>Flutter</span><span>Supabase</span><span>AI</span></div><div class="project-links"><a href="https://github.com/Kajal232005" target="_blank" rel="noreferrer">GitHub profile ↗</a><button class="details-btn" data-project="sahay">Project details +</button></div></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art safety-art"><div class="shield">♡</div><div class="pulse pulse-one"></div><div class="pulse pulse-two"></div><span class="art-caption">Safety at a tap</span></div>
+            <div class="project-content"><div class="project-meta"><span>ANDROID MINI PROJECT</span><span>02 / 02</span></div><h3>Women Safety SOS</h3><p>An Android application concept that helps users send emergency SOS alerts to saved contacts, with gesture-based triggers and location support.</p><div class="tag-list"><span>Android</span><span>Java</span><span>SharedPreferences</span></div><div class="project-links"><a href="https://github.com/Kajal232005" target="_blank" rel="noreferrer">GitHub profile ↗</a><button class="details-btn" data-project="sos">Project details +</button></div></div>
+          </article>
+        </div>
+        <p class="project-footnote"></p>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">MY LEARNING JOURNEY</p><h2>Education & <span class="gradient-text">certifications.</span></h2><p class="section-subtitle">Learning is a journey, not a destination.</p></div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">2023 – 2027 </div><div class="timeline-card"><span class="timeline-label">UNDERGRADUATE</span><h3>B.Tech — Computer Science & Engineering</h3><p>Institute of Engineering and Science, IPS Academy · Indore</p><strong>CGPA: 9.34 / 10</strong></div></div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">2023</div><div class="timeline-card"><span class="timeline-label">HIGHER SECONDARY</span><h3>Class XII</h3><p>M.D.R.L.V.H.S.School Panna</p><strong>87.8%</strong></div></div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">2021</div><div class="timeline-card"><span class="timeline-label">SECONDARY</span><h3>Class X</h3><p>M.D.R.L.V.H.S.School Panna</p><strong>98%</strong></div></div>
+        </div>
+        <div class="cert-heading"><h3>Certifications</h3><span>Courses that keep me curious</span></div>
+        <div class="cert-grid">
+          <div class="cert-card reveal"><span class="cert-mark">Ud</span><div><strong>Mastering Data Structures & Algorithms using C and C++</strong><small>Udemy · September 2024</small></div></div>
+          <div class="cert-card reveal"><span class="cert-mark">Co</span><div><strong>Introduction to Java</strong><small>Coursera · February 2025</small></div></div>
+          <div class="cert-card reveal"><span class="cert-mark">N</span><div><strong>Database Management System</strong><small>NPTEL · September 2025</small></div></div>
+          <div class="cert-card reveal"><span class="cert-mark">Co</span><div><strong>Generative AI: Prompt Engineering Basics</strong><small>Coursera · February 2026</small></div></div>
+          <div class="cert-card reveal"><span class="cert-mark">Or</span><div><strong>Agentic AI Foundations</strong><small>Oracle · July 2026</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-copy reveal"><p class="eyebrow">LET'S TALK</p><h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2><p>I'm open to connecting with people, exploring opportunities, and discussing interesting ideas in technology.</p><div class="contact-info"><div><span class="contact-icon">✉</span><span><small>Email</small><strong id="emailText">lodhikajal2810@gmail.com</strong></span><button class="copy-btn" id="copyEmail" aria-label="Copy email">Copy</button></div><div><span class="contact-icon">⌖</span><span><small>Location</small><strong>Indore, Madhya Pradesh, India</strong></span></div></div></div>
+        <form class="contact-form reveal" id="contactForm">
+          <h3>Send a message</h3><p>Fill this out and your email app will open with your message.</p>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex" required>
+          <label for="senderEmail">Email address</label><input id="senderEmail" name="email" type="email" placeholder="alex@example.com" required>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Hello Kajal, I'd like to talk about..." required></textarea>
+          <button class="btn btn-primary submit-btn" type="submit">Send email <span>↗</span></button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">k<span>.</span></a><p>Designed & built with curiosity <span>♡</span> · <span id="year"></span> Kajal Singh Lodhi</p><a href="#top" class="back-top">Back to top ↑</a></div></footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close dialog">×</button><p class="eyebrow">PROJECT OVERVIEW</p><h2 id="modalTitle">Project</h2><p id="modalDescription"></p><div id="modalStack" class="tag-list"></div><p class="modal-note">This is a portfolio summary. Add screenshots, a live demo, and a repository link as your project documentation grows.</p></div>
+  </div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+</body>
+</html>
